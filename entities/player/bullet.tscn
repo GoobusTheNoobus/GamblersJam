@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://5neaqdr0ya8t"]
+
+[ext_resource type="Script" uid="uid://be258a2bs5m6i" path="res://entities/player/bullet.gd" id="1_o27as"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2qgwa"]
+
+[node name="Bullet" type="Node2D"]
+script = ExtResource("1_o27as")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CapsuleShape2D_2qgwa")
