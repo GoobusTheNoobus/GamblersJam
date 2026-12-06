@@ -74,11 +74,20 @@ offset_left = 484.0
 offset_top = 218.0
 offset_right = 968.0
 offset_bottom = 587.0
-theme_override_constants/separation = 10
+theme_override_constants/separation = 20
 
-[node name="Play" type="Button" parent="Buttons" unique_id=606805891]
-visible = false
+[node name="PlayControl" type="Control" parent="Buttons" unique_id=1089226251]
+custom_minimum_size = Vector2(100, 48)
 layout_mode = 2
+
+[node name="Play" type="Button" parent="Buttons/PlayControl" unique_id=606805891]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
@@ -89,9 +98,18 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
 text = "play!"
 alignment = 2
 
-[node name="Load" type="Button" parent="Buttons" unique_id=1308999965]
-visible = false
+[node name="LoadControl" type="Control" parent="Buttons" unique_id=1602505001]
+custom_minimum_size = Vector2(100, 48)
 layout_mode = 2
+
+[node name="Load" type="Button" parent="Buttons/LoadControl" unique_id=1308999965]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
@@ -102,9 +120,18 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
 text = "load!"
 alignment = 2
 
-[node name="Configure" type="Button" parent="Buttons" unique_id=275004473]
-visible = false
+[node name="ConfigureControl" type="Control" parent="Buttons" unique_id=1282932952]
+custom_minimum_size = Vector2(100, 48)
 layout_mode = 2
+
+[node name="Configure" type="Button" parent="Buttons/ConfigureControl" unique_id=275004473]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
@@ -115,9 +142,18 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
 text = "configure!"
 alignment = 2
 
-[node name="Quit" type="Button" parent="Buttons" unique_id=2034154238]
-visible = false
+[node name="QuitControl" type="Control" parent="Buttons" unique_id=1925415948]
+custom_minimum_size = Vector2(100, 48)
 layout_mode = 2
+
+[node name="Quit" type="Button" parent="Buttons/QuitControl" unique_id=2034154238]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
