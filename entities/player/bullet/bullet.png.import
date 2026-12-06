@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpeu170sq6id4"
-path="res://.godot/imported/bulletstreak.png-6b49d1ba46921b4a8141f94ac10c6973.ctex"
+uid="uid://b0r2l6lmfu8db"
+path="res://.godot/imported/bullet.png-c844392d3840b8f47e60bce33693275d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://entities/player/bulletstreak.png"
-dest_files=["res://.godot/imported/bulletstreak.png-6b49d1ba46921b4a8141f94ac10c6973.ctex"]
+source_file="res://entities/player/bullet/bullet.png"
+dest_files=["res://.godot/imported/bullet.png-c844392d3840b8f47e60bce33693275d.ctex"]
 
 [params]
 

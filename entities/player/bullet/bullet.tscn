@@ -1,8 +1,8 @@
 [gd_scene load_steps=7 format=3 uid="uid://5neaqdr0ya8t"]
 
-[ext_resource type="Script" uid="uid://be258a2bs5m6i" path="res://entities/player/bullet.gd" id="1_o27as"]
-[ext_resource type="Texture2D" uid="uid://b0r2l6lmfu8db" path="res://entities/player/bullet.png" id="2_2qgwa"]
-[ext_resource type="Texture2D" uid="uid://cpeu170sq6id4" path="res://entities/player/bulletstreak.png" id="3_leoqw"]
+[ext_resource type="Script" uid="uid://be258a2bs5m6i" path="res://entities/player/bullet/bullet.gd" id="1_o27as"]
+[ext_resource type="Texture2D" uid="uid://b0r2l6lmfu8db" path="res://entities/player/bullet/bullet.png" id="2_2qgwa"]
+[ext_resource type="Texture2D" uid="uid://cpeu170sq6id4" path="res://entities/player/bullet/bulletstreak.png" id="3_leoqw"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_leoqw"]
 
