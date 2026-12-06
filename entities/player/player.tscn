@@ -17,3 +17,9 @@ shape = SubResource("CapsuleShape2D_symyc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox"]
 shape = SubResource("CapsuleShape2D_abrql")
+
+[node name="Player" type="Sprite2D" parent="."]
+
+[node name="Gun" type="Sprite2D" parent="."]
+
+[node name="Gun Tip" type="Marker2D" parent="Gun"]

@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://b2mr57e5303xp"]
+[gd_scene load_steps=0 format=3 uid="uid://b2mr57e5303xp"]
 
 [ext_resource type="Texture2D" uid="uid://dsmpgrfe5eyre" path="res://assets/deathscreen_fixed.png" id="1_ex68u"]
 [ext_resource type="FontFile" uid="uid://reesfgbm8ymt" path="res://styles/xkcd-script.ttf" id="2_6bi5g"]
