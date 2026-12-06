@@ -1,8 +1,17 @@
-[gd_scene load_steps=3 format=3 uid="uid://5neaqdr0ya8t"]
+[gd_scene load_steps=7 format=3 uid="uid://5neaqdr0ya8t"]
 
 [ext_resource type="Script" uid="uid://be258a2bs5m6i" path="res://entities/player/bullet.gd" id="1_o27as"]
+[ext_resource type="Texture2D" uid="uid://b0r2l6lmfu8db" path="res://entities/player/bullet.png" id="2_2qgwa"]
+[ext_resource type="Texture2D" uid="uid://cpeu170sq6id4" path="res://entities/player/bulletstreak.png" id="3_leoqw"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2qgwa"]
+[sub_resource type="CircleShape2D" id="CircleShape2D_leoqw"]
+
+[sub_resource type="Curve" id="Curve_uai0c"]
+_data = [Vector2(0, 0.9747735), 0.0, -1.0404669, 0, 0, Vector2(1, 0), -0.9641872, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_6l8jt"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [node name="Bullet" type="Node2D"]
 script = ExtResource("1_o27as")
@@ -10,4 +19,18 @@ script = ExtResource("1_o27as")
 [node name="Area2D" type="Area2D" parent="."]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-shape = SubResource("CapsuleShape2D_2qgwa")
+shape = SubResource("CircleShape2D_leoqw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_2qgwa")
+
+[node name="Line2D" type="Line2D" parent="."]
+texture_repeat = 2
+points = PackedVector2Array(0, 0, 0, 0)
+width_curve = SubResource("Curve_uai0c")
+gradient = SubResource("Gradient_6l8jt")
+texture = ExtResource("3_leoqw")
+texture_mode = 1
+begin_cap_mode = 2
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
