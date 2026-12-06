@@ -1,6 +1,22 @@
-[gd_resource type="Theme" load_steps=2 format=3 uid="uid://bcucjh2l80ijm"]
+[gd_resource type="Theme" format=3 uid="uid://bcucjh2l80ijm"]
 
 [ext_resource type="FontFile" uid="uid://reesfgbm8ymt" path="res://styles/xkcd-script.ttf" id="1_7klfi"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xew12"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7klfi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kntvc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b8u0n"]
+
 [resource]
 default_font = ExtResource("1_7klfi")
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_focus_color = Color(0, 0, 0, 1)
+Button/colors/font_hover_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(0.20942688, 0.8475244, 0.87890625, 1)
+Button/styles/disabled = SubResource("StyleBoxEmpty_xew12")
+Button/styles/focus = SubResource("StyleBoxEmpty_7klfi")
+Button/styles/hover = SubResource("StyleBoxEmpty_kntvc")
+Button/styles/pressed = SubResource("StyleBoxEmpty_b8u0n")
