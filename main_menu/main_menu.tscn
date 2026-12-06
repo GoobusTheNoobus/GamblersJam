@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://bym3fpk0mbaqx"]
+[gd_scene load_steps=5 format=3 uid="uid://bym3fpk0mbaqx"]
 
 [ext_resource type="Texture2D" uid="uid://b8iy5yu0dil3p" path="res://assets/menu_bg.jpg" id="1_oa53l"]
 [ext_resource type="Script" uid="uid://crvgk81i3hy76" path="res://main_menu/startup_anim.gd" id="2_d3a7t"]
@@ -40,12 +40,12 @@ corner_radius_bottom_right = 3
 corner_radius_bottom_left = 3
 corner_detail = 5
 
-[node name="MainMenu" type="Control" unique_id=687643992]
+[node name="MainMenu" type="Control"]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("2_d3a7t")
 
-[node name="Background" type="TextureRect" parent="." unique_id=37562532]
+[node name="Background" type="TextureRect" parent="."]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -57,7 +57,7 @@ grow_vertical = 2
 texture = ExtResource("1_oa53l")
 expand_mode = 1
 
-[node name="Title" type="Label" parent="." unique_id=547849037]
+[node name="Title" type="Label" parent="."]
 layout_mode = 0
 offset_left = 106.0
 offset_top = 90.0
@@ -68,7 +68,7 @@ theme_override_font_sizes/font_size = 64
 text = "Insert Tuff Name"
 script = SubResource("GDScript_d3a7t")
 
-[node name="Buttons" type="VBoxContainer" parent="." unique_id=1378281913]
+[node name="Buttons" type="VBoxContainer" parent="."]
 layout_mode = 0
 offset_left = 484.0
 offset_top = 218.0
@@ -76,11 +76,11 @@ offset_right = 968.0
 offset_bottom = 587.0
 theme_override_constants/separation = 20
 
-[node name="PlayControl" type="Control" parent="Buttons" unique_id=1089226251]
+[node name="PlayControl" type="Control" parent="Buttons"]
 custom_minimum_size = Vector2(100, 48)
 layout_mode = 2
 
-[node name="Play" type="Button" parent="Buttons/PlayControl" unique_id=606805891]
+[node name="Play" type="Button" parent="Buttons/PlayControl"]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -98,11 +98,11 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
 text = "play!"
 alignment = 2
 
-[node name="LoadControl" type="Control" parent="Buttons" unique_id=1602505001]
+[node name="LoadControl" type="Control" parent="Buttons"]
 custom_minimum_size = Vector2(100, 48)
 layout_mode = 2
 
-[node name="Load" type="Button" parent="Buttons/LoadControl" unique_id=1308999965]
+[node name="Load" type="Button" parent="Buttons/LoadControl"]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -120,11 +120,11 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
 text = "load!"
 alignment = 2
 
-[node name="ConfigureControl" type="Control" parent="Buttons" unique_id=1282932952]
+[node name="ConfigureControl" type="Control" parent="Buttons"]
 custom_minimum_size = Vector2(100, 48)
 layout_mode = 2
 
-[node name="Configure" type="Button" parent="Buttons/ConfigureControl" unique_id=275004473]
+[node name="Configure" type="Button" parent="Buttons/ConfigureControl"]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -142,11 +142,11 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
 text = "configure!"
 alignment = 2
 
-[node name="QuitControl" type="Control" parent="Buttons" unique_id=1925415948]
+[node name="QuitControl" type="Control" parent="Buttons"]
 custom_minimum_size = Vector2(100, 48)
 layout_mode = 2
 
-[node name="Quit" type="Button" parent="Buttons/QuitControl" unique_id=2034154238]
+[node name="Quit" type="Button" parent="Buttons/QuitControl"]
 visible = false
 layout_mode = 1
 anchors_preset = 15
