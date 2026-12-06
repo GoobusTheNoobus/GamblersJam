@@ -1,0 +1,129 @@
+[gd_scene format=3 uid="uid://bym3fpk0mbaqx"]
+
+[ext_resource type="Texture2D" uid="uid://b8iy5yu0dil3p" path="res://assets/menu_bg.jpg" id="1_oa53l"]
+[ext_resource type="Script" uid="uid://crvgk81i3hy76" path="res://main_menu/startup_anim.gd" id="2_d3a7t"]
+
+[sub_resource type="GDScript" id="GDScript_d3a7t"]
+script/source = "extends Label
+
+# animates the lable entering smoothly from the left
+func _ready() -> void:
+	
+	# moves the x and opacity to where they are now 
+	var tween := create_tween()
+	tween.tween_property(
+		self, 
+		\"position:x\", 
+		self.position.x, 
+		1
+	).set_trans(Tween.TRANS_QUINT).set_ease(Tween.EASE_OUT)
+	tween.parallel().tween_property(
+		self, 
+		\"modulate:a\", 
+		self.modulate.a, 
+		1.3
+	).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	
+	# initially make it less visible and slightly off
+	self.position.x -= 300
+	self.modulate.a = 0.0
+	 
+	# play anim
+	tween.play()
+"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3shxk"]
+bg_color = Color(0.13725491, 0.13725491, 0.13725491, 0)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[node name="MainMenu" type="Control" unique_id=687643992]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("2_d3a7t")
+
+[node name="Background" type="TextureRect" parent="." unique_id=37562532]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1152.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_oa53l")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="." unique_id=547849037]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 90.0
+offset_right = 687.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "Insert Tuff Name"
+script = SubResource("GDScript_d3a7t")
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=1378281913]
+layout_mode = 0
+offset_left = 484.0
+offset_top = 218.0
+offset_right = 968.0
+offset_bottom = 587.0
+theme_override_constants/separation = 10
+
+[node name="Play" type="Button" parent="Buttons" unique_id=606805891]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
+text = "play!"
+alignment = 2
+
+[node name="Load" type="Button" parent="Buttons" unique_id=1308999965]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
+text = "load!"
+alignment = 2
+
+[node name="Configure" type="Button" parent="Buttons" unique_id=275004473]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
+text = "configure!"
+alignment = 2
+
+[node name="Quit" type="Button" parent="Buttons" unique_id=2034154238]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_3shxk")
+text = "quit :("
+alignment = 2
