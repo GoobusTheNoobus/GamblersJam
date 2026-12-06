@@ -17,3 +17,17 @@ Main
 
   |      ⊢ Camera and UI 
 ```
+
+If we go with a game that requires upgrades to projectiles, then we should use ** dependency injection ** :
+
+(this is some pseudocode)
+
+```
+class BulletModifier{
+	function applyModifier(Bullet){
+		return new_bullet_with_effect
+	}
+}
+```
+
+so whenever we need to apply effects we just use the BulletModifiers
