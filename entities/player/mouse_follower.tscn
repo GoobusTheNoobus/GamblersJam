@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://jw5hhuc8rtv2"]
+
+[ext_resource type="Script" uid="uid://dnouc3smp87ud" path="res://entities/player/mouse_follower.gd" id="1_kukkn"]
+[ext_resource type="Texture2D" uid="uid://n8uw445ys21" path="res://entities/player/cursor.png" id="2_ymq7e"]
+
+[node name="MouseFollower" type="Node2D"]
+script = ExtResource("1_kukkn")
+
+[node name="Cursor" type="Sprite2D" parent="."]
+texture = ExtResource("2_ymq7e")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 9.0
+offset_top = 4.0
+offset_right = 18.0
+offset_bottom = 11.0
+theme_override_colors/font_color = Color(0.003921569, 0.76862746, 1, 1)
+theme_override_font_sizes/font_size = 5
+text = "1"
