@@ -25,3 +25,5 @@ shape = SubResource("CapsuleShape2D_abrql")
 [node name="Gun" type="Sprite2D" parent="."]
 
 [node name="Gun Tip" type="Marker2D" parent="Gun"]
+
+[node name="Camera2D" type="Camera2D" parent="."]

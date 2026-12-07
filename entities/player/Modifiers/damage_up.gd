@@ -7,8 +7,7 @@ func can_take_modifier(player : Player) -> bool:
 		return false
 
 func on_take_modifier(player : Player) -> void:
-	player.max_health -= 10
-	player.health = min(player.health, player.max_health)
+	player.health -= 10
 
 func apply_to_bullet(bullet : Bullet) -> void:
 	bullet.damage += 10
