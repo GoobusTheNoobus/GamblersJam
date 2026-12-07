@@ -1,4 +1,4 @@
-@tool
+
 extends Node2D
 class_name Bullet
 
@@ -14,11 +14,12 @@ var trail_length : float = 100
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	start_pos = position
+	trail_length = speed * 0.2
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	## position += direction * delta * speed
+	position += direction * delta * speed
 	$Line2D.global_position = Vector2.ZERO
 	
 	if (position - start_pos).length() < trail_length:
@@ -26,7 +27,9 @@ func _process(delta: float) -> void:
 	else:
 		$Line2D.points = PackedVector2Array([position, position - direction * trail_length])
 
-
+func set_size(radius : float):
+	$Line2D.width = 2 * radius + 1
+	$Sprite2D.scale = radius / 16
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
