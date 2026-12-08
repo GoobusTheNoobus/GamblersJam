@@ -6,12 +6,9 @@ class_name Modifier
 ## the player as input to make implementing things easier
 ## (i.e. can access player health directly)
 
-## This function checks if the player can take the modifier.
-## For example, if you have a modifier which subtracts 10 health, then this 
-## function would look like 
-## if player.max_health >= 10 return true
-@abstract
-func can_take_modifier(player : Player) -> bool
+@export var name : String
+@export_multiline var description : String
+@export var icon : Texture2D
 
 ## This function should be called when you take the modifier.
 ## For one-off things like "lose 10 health" or something like that

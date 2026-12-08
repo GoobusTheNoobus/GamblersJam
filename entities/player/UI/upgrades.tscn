@@ -1,0 +1,43 @@
+[gd_scene load_steps=4 format=3 uid="uid://b17jykjnk0gdp"]
+
+[ext_resource type="Script" uid="uid://xrx835u3nqr6" path="res://entities/player/UI/upgrades.gd" id="1_desh7"]
+[ext_resource type="Script" uid="uid://dbnr3kfdrkx1k" path="res://entities/player/modifier.gd" id="2_hxs70"]
+[ext_resource type="PackedScene" uid="uid://dmhbn6a86s345" path="res://entities/player/UI/upgrade.tscn" id="2_l2n0h"]
+
+[node name="Upgrades" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -576.0
+offset_top = -324.0
+offset_right = 576.0
+offset_bottom = 324.0
+script = ExtResource("1_desh7")
+upgrades = Array[ExtResource("2_hxs70")]([null])
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="Upgrade1" parent="MarginContainer/HBoxContainer" instance=ExtResource("2_l2n0h")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Upgrade2" parent="MarginContainer/HBoxContainer" instance=ExtResource("2_l2n0h")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Upgrade3" parent="MarginContainer/HBoxContainer" instance=ExtResource("2_l2n0h")]
+unique_name_in_owner = true
+layout_mode = 2

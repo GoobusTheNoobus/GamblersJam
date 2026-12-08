@@ -11,7 +11,6 @@ func _process(delta: float) -> void:
 	$Label.text = str(player.ammo)
 	
 	if Input.is_action_just_pressed("escape"):
-
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	
 	if Input.is_action_just_pressed("shoot"):

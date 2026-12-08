@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://jw5hhuc8rtv2"]
 
-[ext_resource type="Script" uid="uid://dnouc3smp87ud" path="res://entities/player/mouse_follower.gd" id="1_kukkn"]
-[ext_resource type="Texture2D" uid="uid://n8uw445ys21" path="res://entities/player/cursor.png" id="2_ymq7e"]
+[ext_resource type="Script" uid="uid://dnouc3smp87ud" path="res://entities/player/UI/mouse_follower.gd" id="1_kukkn"]
+[ext_resource type="Texture2D" uid="uid://n8uw445ys21" path="res://entities/player/UI/cursor.png" id="2_ymq7e"]
 
 [node name="MouseFollower" type="Node2D"]
 script = ExtResource("1_kukkn")
