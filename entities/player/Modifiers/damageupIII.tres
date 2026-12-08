@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="BasicModifier" load_steps=2 format=3 uid="uid://cr8e8v8pom8v5"]
+[gd_resource type="Resource" script_class="BasicModifier" format=3 uid="uid://cr8e8v8pom8v5"]
 
 [ext_resource type="Script" uid="uid://sdl32t101xx" path="res://entities/player/Modifiers/basicModifier.gd" id="1_k3048"]
 
