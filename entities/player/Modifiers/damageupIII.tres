@@ -7,5 +7,5 @@ script = ExtResource("1_k3048")
 damageBonus = 10.0
 reloadBonus = 0.5
 name = "Damage Up III"
-description = "+[color=\\\"cyan\\\"]10[/color] damage but +[color=\\\"red\\\"]0.5[/color] seconds to reload speed."
+description = "+[color=\"cyan\"]10[/color] damage but +[color=\"red\"]0.5[/color] seconds to reload speed."
 metadata/_custom_type_script = "uid://sdl32t101xx"

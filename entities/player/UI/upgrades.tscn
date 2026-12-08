@@ -1,8 +1,13 @@
-[gd_scene load_steps=4 format=3 uid="uid://b17jykjnk0gdp"]
+[gd_scene load_steps=9 format=3 uid="uid://b17jykjnk0gdp"]
 
 [ext_resource type="Script" uid="uid://xrx835u3nqr6" path="res://entities/player/UI/upgrades.gd" id="1_desh7"]
 [ext_resource type="Script" uid="uid://dbnr3kfdrkx1k" path="res://entities/player/modifier.gd" id="2_hxs70"]
 [ext_resource type="PackedScene" uid="uid://dmhbn6a86s345" path="res://entities/player/UI/upgrade.tscn" id="2_l2n0h"]
+[ext_resource type="Resource" uid="uid://yj3mf6sgueq1" path="res://entities/player/Modifiers/damageupI.tres" id="3_epug3"]
+[ext_resource type="Resource" uid="uid://rbcic7g2ltwp" path="res://entities/player/Modifiers/damageupII.tres" id="4_ift5p"]
+[ext_resource type="Resource" uid="uid://cr8e8v8pom8v5" path="res://entities/player/Modifiers/damageupIII.tres" id="5_a4ycq"]
+[ext_resource type="Resource" uid="uid://cxkhega2wqkw4" path="res://entities/player/Modifiers/healthup.tres" id="6_a4ycq"]
+[ext_resource type="Resource" uid="uid://bn2kqam0lb7rt" path="res://entities/player/Modifiers/pierce.tres" id="7_lo10a"]
 
 [node name="Upgrades" type="Control"]
 layout_mode = 3
@@ -12,7 +17,7 @@ offset_top = -324.0
 offset_right = 576.0
 offset_bottom = 324.0
 script = ExtResource("1_desh7")
-upgrades = Array[ExtResource("2_hxs70")]([null])
+upgrades = Array[ExtResource("2_hxs70")]([ExtResource("3_epug3"), ExtResource("4_ift5p"), ExtResource("5_a4ycq"), ExtResource("6_a4ycq"), ExtResource("7_lo10a")])
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
 layout_mode = 1

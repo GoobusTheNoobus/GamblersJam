@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://5j1jyusm70e4" path="res://entities/player/player.gd" id="1_symyc"]
 [ext_resource type="PackedScene" uid="uid://5neaqdr0ya8t" path="res://entities/player/bullet/bullet.tscn" id="2_abrql"]
-[ext_resource type="PackedScene" uid="uid://dmhbn6a86s345" path="res://entities/player/UI/upgrade.tscn" id="3_sglur"]
+[ext_resource type="PackedScene" uid="uid://b17jykjnk0gdp" path="res://entities/player/UI/upgrades.tscn" id="3_sglur"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_symyc"]
 
@@ -29,41 +29,7 @@ shape = SubResource("CapsuleShape2D_abrql")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 
-[node name="Upgrades" type="Control" parent="."]
-layout_mode = 3
-anchors_preset = 0
-offset_left = -576.0
-offset_top = -324.0
-offset_right = 576.0
-offset_bottom = 324.0
-
-[node name="MarginContainer" type="MarginContainer" parent="Upgrades"]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/margin_left = 50
-theme_override_constants/margin_top = 50
-theme_override_constants/margin_right = 50
-theme_override_constants/margin_bottom = 50
-
-[node name="HBoxContainer" type="HBoxContainer" parent="Upgrades/MarginContainer"]
-layout_mode = 2
-alignment = 1
-
-[node name="Upgrade1" parent="Upgrades/MarginContainer/HBoxContainer" instance=ExtResource("3_sglur")]
-unique_name_in_owner = true
-layout_mode = 2
-
-[node name="Upgrade2" parent="Upgrades/MarginContainer/HBoxContainer" instance=ExtResource("3_sglur")]
-unique_name_in_owner = true
-layout_mode = 2
-
-[node name="Upgrade3" parent="Upgrades/MarginContainer/HBoxContainer" instance=ExtResource("3_sglur")]
-unique_name_in_owner = true
-layout_mode = 2
+[node name="Upgrades" parent="." instance=ExtResource("3_sglur")]
 
 [node name="UI" type="Control" parent="."]
 layout_mode = 3

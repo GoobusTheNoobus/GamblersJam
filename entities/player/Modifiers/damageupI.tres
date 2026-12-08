@@ -7,5 +7,5 @@ script = ExtResource("1_h140g")
 healthBonus = -10.0
 damageBonus = 10.0
 name = "Damage Up I"
-description = "+[color=\\\"cyan\\\"]10[/color] damage but -[color=\\\"red\\\"]10[/color] health."
+description = "+[color=\"cyan\"]10[/color] damage but -[color=\"red\"]10[/color] health."
 metadata/_custom_type_script = "uid://sdl32t101xx"

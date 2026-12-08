@@ -6,8 +6,11 @@ class_name Modifier
 ## the player as input to make implementing things easier
 ## (i.e. can access player health directly)
 
+## Name of the modifier
 @export var name : String
+## Longer description
 @export_multiline var description : String
+## Icon used for the modifier
 @export var icon : Texture2D
 
 ## This function should be called when you take the modifier.
