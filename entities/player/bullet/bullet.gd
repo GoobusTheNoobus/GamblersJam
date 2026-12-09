@@ -4,8 +4,8 @@ class_name Bullet
 
 var direction : Vector2 = Vector2(1,0)
 var speed : float = 1000
-var pierce_count : int = 1
-var damage : float = 1
+var pierce_count : int = 1 + 999
+var damage : float = 1 + 999
 
 ## Please don't touch these properties through external scripts, they are meant to be private
 var start_pos : Vector2
@@ -15,7 +15,7 @@ var trail_length : float = 100
 func _ready() -> void:
 	trail_length = speed * 0.2
 	start_pos = position
-	speed += damage * 5
+	speed += damage
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

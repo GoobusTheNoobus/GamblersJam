@@ -7,7 +7,12 @@ class_name Enemy
 @export_group("Stats")
 @export var max_health : float = 10
 @export var SPEED : float = 100
-var health : float
+var health : float :
+	set(value):
+		if value <= max_health / 2:
+			$Enemy.texture = damaged_sprite
+		if value <= 0:
+			queue_free()
 var player : Player
 
 func _ready() -> void:
@@ -17,10 +22,11 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	velocity = (player.position - position).normalized() * SPEED
 	velocity += get_soft_collision_vector() * SPEED * 0.5
+	if velocity.x < 0:
+		$Enemy.flip_h = true
+	else:
+		$Enemy.flip_h = false
 	move_and_slide()
-	
-	if health <= 0:
-		queue_free()
 
 func get_soft_collision_vector() -> Vector2:
 	var areas : Array[Area2D] = $Area2D.get_overlapping_areas()

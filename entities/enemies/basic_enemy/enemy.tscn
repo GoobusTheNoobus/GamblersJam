@@ -1,17 +1,22 @@
-[gd_scene load_steps=4 format=3 uid="uid://bqjf7e4woqohw"]
+[gd_scene load_steps=5 format=3 uid="uid://bqjf7e4woqohw"]
 
 [ext_resource type="Script" uid="uid://ctwysjkiiv677" path="res://entities/enemies/basic_enemy/enemy.gd" id="1_fhgui"]
 [ext_resource type="Texture2D" uid="uid://ddxjwp35p6wug" path="res://entities/enemies/basic_enemy/enemy.png" id="2_576nf"]
+[ext_resource type="Texture2D" uid="uid://cdhpujuk0m6dv" path="res://entities/enemies/basic_enemy/enemy_undamaged.png" id="3_576nf"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_h7vhy"]
 
 [node name="Enemy" type="CharacterBody2D"]
 collision_layer = 4
 collision_mask = 4
+motion_mode = 1
+platform_floor_layers = 4294967040
 script = ExtResource("1_fhgui")
+damaged_sprite = ExtResource("2_576nf")
+undamaged_sprite = ExtResource("3_576nf")
 
 [node name="Enemy" type="Sprite2D" parent="."]
-texture = ExtResource("2_576nf")
+scale = Vector2(0.15, 0.15)
 
 [node name="Area2D" type="Area2D" parent="."]
 collision_layer = 8

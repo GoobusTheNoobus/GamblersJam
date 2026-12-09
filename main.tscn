@@ -11,8 +11,6 @@ script = ExtResource("1_ig7tw")
 enemy_scene = ExtResource("2_lquwl")
 player = NodePath("Player")
 
-[node name="MouseFollower" parent="." instance=ExtResource("2_h2yge")]
-
 [node name="Player" parent="." instance=ExtResource("2_0xm2m")]
 unique_name_in_owner = true
 
@@ -25,3 +23,7 @@ scale = Vector2(5, 5)
 texture = ExtResource("4_1bvp3")
 region_enabled = true
 region_rect = Rect2(0, 0, 10000, 10000)
+
+[node name="MouseFollower" parent="." instance=ExtResource("2_h2yge")]
+z_index = 100
+z_as_relative = false
