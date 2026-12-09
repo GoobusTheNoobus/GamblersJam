@@ -34,6 +34,8 @@ func set_size(radius : float):
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
-	pierce_count -= 1
-	if pierce_count == 0:
-		queue_free()
+	if body.get_parent() is Enemy:
+		body.get_parent().health -= damage
+		pierce_count -= 1
+		if pierce_count == 0:
+			queue_free()

@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="GamblersJam"
-run/main_scene="uid://bym3fpk0mbaqx"
+run/main_scene="uid://dpikvxohbfxa5"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -72,7 +72,8 @@ escape={
 
 2d_physics/layer_1="Collision"
 2d_physics/layer_2="Player Hurtbox"
-2d_physics/layer_3="Enemy Hurtbox"
+2d_physics/layer_3="Enemy Collision"
+2d_physics/layer_4="Enemy Hurtbox"
 
 [rendering]
 
