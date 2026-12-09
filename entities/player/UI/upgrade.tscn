@@ -10,6 +10,8 @@ corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
 
 [node name="Upgrade" type="Control"]
+z_index = 100
+z_as_relative = false
 layout_mode = 3
 anchor_right = 0.30400002
 anchor_bottom = 0.846
@@ -67,3 +69,8 @@ grow_horizontal = 2
 grow_vertical = 2
 bbcode_enabled = true
 text = "This is a generic upgrade that makes you more [color=\"#00AAFF\"]strong[/color]  (\"stronger\", is what they call it)."
+
+[connection signal="gui_input" from="MarginContainer" to="." method="_gui_input"]
+[connection signal="gui_input" from="MarginContainer/Panel" to="." method="_gui_input"]
+[connection signal="gui_input" from="MarginContainer/Panel/Label" to="." method="_gui_input"]
+[connection signal="gui_input" from="MarginContainer/Panel/Label2" to="." method="_gui_input"]

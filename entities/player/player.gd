@@ -6,8 +6,22 @@ class_name Player
 @export var offload_speed : float = 0.2
 @export var max_ammo : int = 6
 
+var upgrade_scene : PackedScene = load("res://entities/player/UI/upgrades.tscn")
+
 var max_health : float = 100
 var health : float = 100
+
+var xp : float = 0 : 
+	set(value):
+		if value >= xp_to_next_level:
+			xp = 0
+			xp_to_next_level = level * 3
+			level += 1
+var xp_to_next_level : float = 10
+var level : int = 0 :
+	set(value):
+		var upgrades = upgrade_scene.instantiate()
+		add_child(upgrades)
 
 const SPEED = 300.0
 var modifiers : Array[Modifier] = []

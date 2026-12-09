@@ -13,8 +13,9 @@ var trail_length : float = 100
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	start_pos = position
 	trail_length = speed * 0.2
+	start_pos = position
+	speed += damage * 5
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

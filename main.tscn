@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://dpikvxohbfxa5"]
+[gd_scene load_steps=5 format=3 uid="uid://dpikvxohbfxa5"]
 
 [ext_resource type="Script" uid="uid://bms6d0g5iuryf" path="res://main/main.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://bbh1eypwgh7sa" path="res://entities/player/player.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://jw5hhuc8rtv2" path="res://entities/player/UI/mouse_follower.tscn" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bjsj2bnqmbwra" path="res://assets/grass.png" id="4_1bvp3"]
 
 [node name="Main" type="Node2D"]
 script = ExtResource("1_ig7tw")
@@ -11,3 +12,13 @@ script = ExtResource("1_ig7tw")
 
 [node name="Player" parent="." instance=ExtResource("2_0xm2m")]
 unique_name_in_owner = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = -10
+z_as_relative = false
+texture_filter = 1
+texture_repeat = 2
+scale = Vector2(5, 5)
+texture = ExtResource("4_1bvp3")
+region_enabled = true
+region_rect = Rect2(0, 0, 10000, 10000)

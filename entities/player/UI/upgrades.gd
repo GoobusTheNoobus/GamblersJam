@@ -12,3 +12,16 @@ func _ready() -> void:
 	for upgrade_slot in $MarginContainer/HBoxContainer.get_children():
 		upgrade_slot.set_modifier(upgrades_to_give[i])
 		i += 1
+
+func addModifier(modifier) -> void:
+	player.modifiers.append(modifier)
+	queue_free()
+
+func upgrade1_clicked(modifier : Modifier) -> void:
+	addModifier(modifier)
+
+func upgrade2_clicked(modifier : Modifier) -> void:
+	addModifier(modifier)
+
+func upgrade3_clicked(modifier : Modifier) -> void:
+	addModifier(modifier)

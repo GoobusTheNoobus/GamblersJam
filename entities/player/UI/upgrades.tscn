@@ -46,3 +46,7 @@ layout_mode = 2
 [node name="Upgrade3" parent="MarginContainer/HBoxContainer" instance=ExtResource("2_l2n0h")]
 unique_name_in_owner = true
 layout_mode = 2
+
+[connection signal="clicked_on" from="MarginContainer/HBoxContainer/Upgrade1" to="." method="upgrade1_clicked"]
+[connection signal="clicked_on" from="MarginContainer/HBoxContainer/Upgrade2" to="." method="upgrade2_clicked"]
+[connection signal="clicked_on" from="MarginContainer/HBoxContainer/Upgrade3" to="." method="upgrade3_clicked"]

@@ -4,7 +4,7 @@ class_name Upgrade
 
 var modifier : Modifier
 
-signal clicked_on
+signal clicked_on(_modifier)
 
 func set_modifier(_modifier : Modifier):
 	# set_icon(_modifier.icon)
@@ -26,4 +26,5 @@ func _gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 			accept_event()
+			print("Clicked")
 			clicked_on.emit(modifier)
