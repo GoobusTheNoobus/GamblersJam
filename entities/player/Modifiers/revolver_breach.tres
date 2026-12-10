@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RevolverBreach" load_steps=3 format=3 uid="uid://cwtwskdhnx66g"]
+
+[ext_resource type="Texture2D" uid="uid://bybnyrxd0ykix" path="res://entities/player/Modifiers/Art/revolver_breach.png" id="1_nwc82"]
+[ext_resource type="Script" uid="uid://dta8eblr8wgmn" path="res://entities/player/Modifiers/Scripts/revolver_breach.gd" id="2_hcghg"]
+
+[resource]
+script = ExtResource("2_hcghg")
+damageBonus = 20.0
+reloadBonus = -0.5
+pierceBonus = 10
+name = "Revolver Breach"
+description = "You only get one shot. [color=\"red\"]Make it count[/color]"
+icon = ExtResource("1_nwc82")
+metadata/_custom_type_script = "uid://dta8eblr8wgmn"

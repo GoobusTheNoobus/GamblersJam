@@ -1,9 +1,16 @@
-[gd_scene load_steps=4 format=3 uid="uid://dmhbn6a86s345"]
+[gd_scene load_steps=5 format=3 uid="uid://dmhbn6a86s345"]
 
 [ext_resource type="Script" uid="uid://dnsw0hufdesb7" path="res://entities/player/UI/upgrade.gd" id="1_1bikj"]
-[ext_resource type="Texture2D" uid="uid://w7j2gvp7ruf8" path="res://icon.svg" id="1_ll4kt"]
+[ext_resource type="Texture2D" uid="uid://bybnyrxd0ykix" path="res://entities/player/Modifiers/Art/revolver_breach.png" id="2_1bikj"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7djhh"]
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1bikj"]
+bg_color = Color(0.29219002, 0.29219005, 0.29218993, 1)
 corner_radius_top_left = 20
 corner_radius_top_right = 20
 corner_radius_bottom_right = 20
@@ -38,9 +45,23 @@ theme_override_constants/margin_bottom = 10
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_7djhh")
 
+[node name="Panel" type="Panel" parent="MarginContainer/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 114.0
+offset_top = 41.0
+offset_right = -116.0
+offset_bottom = -387.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1bikj")
+
 [node name="Sprite2D" type="Sprite2D" parent="MarginContainer/Panel"]
-position = Vector2(161, 87)
-texture = ExtResource("1_ll4kt")
+position = Vector2(164, 90)
+scale = Vector2(0.25, 0.247)
+texture = ExtResource("2_1bikj")
 
 [node name="Label" type="Label" parent="MarginContainer/Panel"]
 layout_mode = 1

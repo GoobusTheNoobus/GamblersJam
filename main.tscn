@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bqjf7e4woqohw" path="res://entities/enemies/basic_enemy/enemy.tscn" id="2_lquwl"]
 [ext_resource type="Texture2D" uid="uid://bjsj2bnqmbwra" path="res://assets/grass.png" id="4_1bvp3"]
 
-[node name="Main" type="Node2D" node_paths=PackedStringArray("player")]
+[node name="Game" type="Node2D" node_paths=PackedStringArray("player")]
 script = ExtResource("1_ig7tw")
 enemy_scene = ExtResource("2_lquwl")
 player = NodePath("Player")

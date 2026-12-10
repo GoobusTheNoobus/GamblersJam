@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5gb5ujh7a1os"
-path="res://.godot/imported/pistol_50cal.png-fd321edfe1a049ca11f9f9242be6c760.ctex"
+uid="uid://bybnyrxd0ykix"
+path="res://.godot/imported/revolver_breach.png-90a2346866387f4019243c6290928a4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://entities/player/Modifiers/pistol_50cal.png"
-dest_files=["res://.godot/imported/pistol_50cal.png-fd321edfe1a049ca11f9f9242be6c760.ctex"]
+source_file="res://entities/player/Modifiers/Art/revolver_breach.png"
+dest_files=["res://.godot/imported/revolver_breach.png-90a2346866387f4019243c6290928a4f.ctex"]
 
 [params]
 

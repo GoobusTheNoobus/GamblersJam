@@ -2,9 +2,9 @@ extends CharacterBody2D
 class_name Player
 
 @export var bullet_scene : PackedScene
-@export var reload_speed : float = 2
-@export var offload_speed : float = 0.2
-@export var max_ammo : int = 6
+@export var reload_speed : float = 0.1
+@export var offload_speed : float = 0.5
+@export var max_ammo : int = 10
 
 var upgrade_scene : PackedScene = load("res://entities/player/UI/upgrades.tscn")
 
@@ -38,14 +38,17 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("shoot"):
 		if ammo > 0:
 			if offload_counter > offload_speed:
+				if ammo == max_ammo:
+					for modifier in modifiers:
+						modifier.first_shot(self)
+				ammo -= 1
 				shoot()
 				offload_counter = 0
-				ammo -= 1
 	offload_counter += delta
 	if ammo == 0:
 		reload_counter += delta
 	if reload_counter > reload_speed:
-		ammo = 6
+		ammo = max_ammo
 		reload_counter = 0
 
 	move_and_slide()
@@ -56,5 +59,5 @@ func shoot() -> void:
 	bullet.position = $"Gun/Gun Tip".global_position
 	bullet.direction = (get_global_mouse_position() - position).normalized()
 	for modifier in modifiers:
-		modifier.apply_to_bullet(bullet)
+		modifier.apply_to_bullet(bullet, self)
 	add_sibling(bullet)

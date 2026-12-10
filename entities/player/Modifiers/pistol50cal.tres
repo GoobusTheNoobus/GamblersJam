@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Pistol50cal" load_steps=3 format=3 uid="uid://cnbv5cw672nub"]
+
+[ext_resource type="Texture2D" uid="uid://b5gb5ujh7a1os" path="res://entities/player/Modifiers/Art/pistol_50cal.png" id="1_2bgbn"]
+[ext_resource type="Script" uid="uid://6o1r85rxhm54" path="res://entities/player/Modifiers/Scripts/pistol50cal.gd" id="1_41lx0"]
+
+[resource]
+script = ExtResource("1_41lx0")
+size_modifier = 1.5
+damage_modifier = 20.0
+pierce_modifier = 5
+name = "50 Cal. Pistol"
+description = "Load [color=\"red\"].50 cal[/color] rounds into your trusty revolver. 
++[color=\"cyan\"]20[/color] bullet damage and [color=\"cyan\"]1.5[/color]x bullet size.
+However, there is a [color=\"red\"]1 in 5[/color] chance to misfire."
+icon = ExtResource("1_2bgbn")
+metadata/_custom_type_script = "uid://6o1r85rxhm54"

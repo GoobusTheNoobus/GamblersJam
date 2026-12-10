@@ -20,7 +20,7 @@ func on_take_modifier(player : Player) -> void:
 
 ## This function applies to all bullets you shoot while you
 ## have this modifier.
-func apply_to_bullet(bullet : Bullet) -> void:
+func apply_to_bullet(bullet : Bullet, player : Player) -> void:
 	pass
 
 ## This function is called when you run out of ammo.
